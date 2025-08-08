@@ -1,3 +1,9 @@
 // Start coding here
 
-function Button() {}
+import React from "react";
+
+export const Button = ({ label, colorBg }) => {
+  return (
+    <button style={{ background: colorBg, color: "#fff" }}>{label}</button>
+  );
+};
